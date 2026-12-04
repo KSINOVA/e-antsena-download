@@ -23,7 +23,7 @@ La dernière version du prototype Android est disponible ici :
 
 - **Plateforme :** Android
 - **Type :** Prototype
-- **Version :** v0.4.1
+- **Version :** 1.9.0
 - **Organisation :** KSINOVA
 
 ## Avertissement
